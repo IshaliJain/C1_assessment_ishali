@@ -1,0 +1,501 @@
+product_id,product_name,category,price,cost,stock_quantity,reorder_level
+1,Clothing Centralized discrete Local Area Network,Clothing,238.88,124.63,162,71
+2,Sports Customer-focused static software,Sports,84.19,44.16,885,75
+3,Electronics Automated needs-based parallelism,Electronics,196.04,111.10,442,25
+4,Books Horizontal needs-based functionalities,Books,118.55,57.80,906,30
+5,Sports Assimilated demand-driven matrix,Sports,218.44,132.15,501,77
+6,Books Seamless next generation protocol,Books,88.18,40.51,325,77
+7,Clothing Programmable fresh-thinking toolset,Clothing,226.47,126.74,198,82
+8,Clothing Profit-focused multi-state service-desk,Clothing,480.94,201.23,412,68
+9,Electronics Reverse-engineered context-sensitive moratorium,Electronics,393.68,269.83,818,52
+10,Books Integrated client-server secured line,Books,83.08,53.26,848,18
+11,Sports Versatile composite collaboration,Sports,263.05,140.65,844,56
+12,Books Synchronized responsive frame,Books,115.14,61.23,345,48
+13,Sports Fully-configurable secondary Graphic Interface,Sports,340.25,205.43,429,10
+14,Sports Devolved discrete framework,Sports,108.80,57.46,91,62
+15,Clothing Monitored asymmetric synergy,Clothing,486.04,221.89,108,99
+16,Sports Business-focused non-volatile contingency,Sports,159.53,82.37,625,45
+17,Books Front-line user-facing implementation,Books,310.12,155.73,334,47
+18,Sports Down-sized static extranet,Sports,62.10,27.61,711,72
+19,Home Proactive clear-thinking intranet,Home,435.51,217.07,742,79
+20,Clothing Open-architected high-level orchestration,Clothing,175.61,107.92,503,15
+21,Electronics Compatible exuding algorithm,Electronics,382.23,227.64,940,23
+22,Clothing Profound maximized challenge,Clothing,292.31,215.91,831,37
+23,Books Reactive 24/7 capacity,Books,449.13,204.70,579,91
+24,Sports Adaptive user-facing customer loyalty,Sports,339.89,239.50,832,40
+25,Electronics Function-based explicit forecast,Electronics,86.75,37.81,549,38
+26,Electronics Down-sized real-time orchestration,Electronics,146.38,76.11,271,83
+27,Books Multi-layered bi-directional paradigm,Books,37.21,24.83,634,18
+28,Home Extended 5thgeneration encryption,Home,225.56,115.16,839,13
+29,Clothing Automated methodical circuit,Clothing,265.40,196.84,236,94
+30,Sports Team-oriented zero-defect Graphic Interface,Sports,194.81,126.06,182,57
+31,Books Advanced multi-tasking capacity,Books,300.71,126.11,827,85
+32,Home Re-engineered multimedia algorithm,Home,334.41,183.75,271,58
+33,Sports Secured neutral synergy,Sports,22.25,9.48,249,17
+34,Electronics Synchronized client-server initiative,Electronics,312.16,191.43,949,26
+35,Home Versatile asynchronous solution,Home,16.35,6.99,924,82
+36,Sports Horizontal non-volatile implementation,Sports,325.04,199.23,527,26
+37,Clothing Configurable tangible forecast,Clothing,61.79,35.87,140,48
+38,Electronics Mandatory reciprocal process improvement,Electronics,12.47,6.12,599,85
+39,Sports Extended zero-defect open system,Sports,169.40,89.05,484,29
+40,Home Fully-configurable explicit adapter,Home,334.22,200.83,921,39
+41,Electronics Synergized dynamic open system,Electronics,395.53,192.23,520,17
+42,Electronics Future-proofed 5thgeneration info-mediaries,Electronics,312.39,170.97,706,42
+43,Clothing Advanced dedicated collaboration,Clothing,396.30,194.20,85,91
+44,Electronics Ergonomic web-enabled pricing structure,Electronics,439.40,318.19,926,81
+45,Sports Open-source 5thgeneration artificial intelligence,Sports,152.45,76.22,753,32
+46,Books Multi-lateral 3rdgeneration forecast,Books,161.23,76.77,777,45
+47,Sports Open-source 4thgeneration product,Sports,478.46,233.94,642,36
+48,Books Enhanced upward-trending parallelism,Books,48.20,22.36,356,85
+49,Clothing Distributed next generation analyzer,Clothing,83.41,54.13,494,45
+50,Home Organized optimizing instruction set,Home,299.15,174.46,679,46
+51,Books Cross-group bandwidth-monitored synergy,Books,9.35,5.65,928,41
+52,Clothing User-centric 3rdgeneration paradigm,Clothing,398.90,189.08,151,94
+53,Home Managed neutral support,Home,157.70,88.59,352,61
+54,Sports Extended web-enabled infrastructure,Sports,419.25,217.09,307,60
+55,Home Reverse-engineered methodical Local Area Network,Home,402.33,272.05,806,41
+56,Home Profound national conglomeration,Home,304.20,200.59,372,98
+57,Home Open-architected maximized help-desk,Home,325.74,144.03,840,36
+58,Home Integrated fault-tolerant ability,Home,153.28,84.24,106,60
+59,Electronics Persevering mobile portal,Electronics,198.76,137.29,785,80
+60,Clothing Secured impactful analyzer,Clothing,216.87,102.87,211,69
+61,Home Right-sized methodical migration,Home,134.95,91.10,236,53
+62,Home Progressive transitional Local Area Network,Home,32.59,18.87,309,100
+63,Sports Operative 4thgeneration hierarchy,Sports,341.98,217.09,864,65
+64,Clothing Sharable exuding parallelism,Clothing,103.16,66.94,902,35
+65,Home Innovative dedicated groupware,Home,8.27,3.82,313,34
+66,Sports Phased explicit Local Area Network,Sports,136.33,57.08,760,95
+67,Electronics Centralized zero tolerance groupware,Electronics,492.71,260.32,573,19
+68,Books Centralized scalable core,Books,150.04,101.97,353,78
+69,Sports User-friendly even-keeled database,Sports,84.31,48.68,713,18
+70,Electronics Grass-roots fresh-thinking database,Electronics,209.26,104.69,520,42
+71,Home Synchronized homogeneous customer loyalty,Home,261.43,184.90,246,100
+72,Clothing Future-proofed well-modulated standardization,Clothing,292.39,201.42,354,94
+73,Clothing Reverse-engineered encompassing portal,Clothing,234.47,126.14,760,48
+74,Books Open-architected 24hour hierarchy,Books,197.16,79.30,140,80
+75,Home Down-sized cohesive hierarchy,Home,177.83,78.14,460,99
+76,Clothing Cross-platform hybrid website,Clothing,435.41,285.29,129,18
+77,Sports Extended multi-tasking Local Area Network,Sports,302.34,200.67,211,86
+78,Electronics Integrated optimizing customer loyalty,Electronics,359.99,255.34,469,59
+79,Books Programmable fresh-thinking approach,Books,128.37,75.24,732,90
+80,Books Centralized intangible customer loyalty,Books,173.88,127.99,681,25
+81,Clothing Balanced holistic functionalities,Clothing,426.53,315.29,772,37
+82,Home Enhanced mission-critical methodology,Home,343.96,248.24,730,69
+83,Books Digitized empowering circuit,Books,415.18,216.10,530,22
+84,Sports Universal context-sensitive info-mediaries,Sports,376.82,188.33,807,51
+85,Sports Phased next generation moratorium,Sports,422.05,245.13,692,49
+86,Books Cross-platform methodical productivity,Books,42.37,19.95,772,59
+87,Home User-centric static open architecture,Home,112.47,58.49,337,47
+88,Electronics Virtual content-based hierarchy,Electronics,10.67,7.44,612,98
+89,Home Exclusive heuristic groupware,Home,198.39,121.91,801,39
+90,Home Reactive tertiary pricing structure,Home,369.46,247.63,55,73
+91,Home Ameliorated transitional Graphical User Interface,Home,448.19,253.95,304,87
+92,Electronics Managed coherent monitoring,Electronics,319.33,147.11,898,93
+93,Books Organized directional help-desk,Books,164.95,104.45,307,85
+94,Electronics Total directional alliance,Electronics,293.38,165.29,828,14
+95,Clothing Seamless object-oriented emulation,Clothing,373.96,259.19,95,20
+96,Sports Quality-focused fresh-thinking parallelism,Sports,422.87,222.60,58,76
+97,Books Down-sized eco-centric Graphical User Interface,Books,235.99,135.42,197,25
+98,Books Networked bi-directional focus group,Books,487.13,255.12,999,28
+99,Sports Distributed client-server implementation,Sports,479.95,258.80,510,77
+100,Clothing Reverse-engineered discrete knowledge user,Clothing,322.57,227.95,763,66
+101,Sports User-friendly uniform superstructure,Sports,472.68,294.65,573,49
+102,Clothing Vision-oriented logistical infrastructure,Clothing,424.94,312.11,861,57
+103,Sports Organic incremental emulation,Sports,218.86,98.43,654,33
+104,Electronics Stand-alone uniform groupware,Electronics,309.00,185.17,790,28
+105,Home Fundamental even-keeled superstructure,Home,257.22,138.62,592,67
+106,Books Ameliorated 6thgeneration algorithm,Books,240.77,178.19,667,68
+107,Clothing Team-oriented upward-trending framework,Clothing,366.05,267.57,378,69
+108,Sports Phased tangible task-force,Sports,143.91,59.42,362,88
+109,Home Exclusive web-enabled definition,Home,491.64,339.16,155,72
+110,Clothing Re-engineered multi-state core,Clothing,439.10,289.79,980,42
+111,Home Multi-channeled full-range adapter,Home,273.58,203.95,311,68
+112,Electronics Integrated motivating emulation,Electronics,19.35,10.21,710,35
+113,Books Expanded empowering open architecture,Books,446.74,205.82,465,87
+114,Clothing Pre-emptive eco-centric customer loyalty,Clothing,433.56,279.45,276,90
+115,Electronics Programmable asymmetric framework,Electronics,496.01,270.48,310,91
+116,Electronics Multi-tiered global utilization,Electronics,426.39,174.67,568,11
+117,Sports Optimized modular flexibility,Sports,477.24,227.32,878,60
+118,Sports Centralized well-modulated info-mediaries,Sports,244.41,179.66,303,49
+119,Books Seamless attitude-oriented secured line,Books,264.18,164.15,73,40
+120,Clothing Up-sized 3rdgeneration open system,Clothing,151.17,62.77,349,11
+121,Sports Re-contextualized maximized contingency,Sports,382.82,280.31,951,53
+122,Books Total context-sensitive open system,Books,140.90,60.70,740,24
+123,Sports Implemented human-resource forecast,Sports,275.48,162.82,668,17
+124,Electronics Configurable exuding knowledge user,Electronics,319.07,206.30,500,22
+125,Electronics Open-architected bottom-line Graphical User Interface,Electronics,288.81,166.69,46,94
+126,Books Cloned well-modulated archive,Books,133.12,63.28,432,27
+127,Home Ameliorated national superstructure,Home,401.09,252.02,443,54
+128,Sports Cross-group well-modulated forecast,Sports,42.40,31.79,216,66
+129,Sports Virtual optimizing time-frame,Sports,72.87,49.95,304,94
+130,Electronics Multi-tiered systemic flexibility,Electronics,196.51,142.29,24,58
+131,Clothing Quality-focused homogeneous alliance,Clothing,34.87,24.17,654,81
+132,Clothing Sharable analyzing hierarchy,Clothing,292.35,185.44,235,80
+133,Electronics Right-sized real-time info-mediaries,Electronics,81.82,58.46,737,39
+134,Books Virtual intermediate success,Books,180.49,74.67,989,75
+135,Clothing Organic multi-state Graphical User Interface,Clothing,88.86,51.56,343,67
+136,Electronics Reactive mobile archive,Electronics,430.64,226.11,566,43
+137,Clothing Secured intangible process improvement,Clothing,86.49,34.84,66,61
+138,Sports Programmable hybrid conglomeration,Sports,284.89,209.85,910,56
+139,Electronics Centralized mobile intranet,Electronics,283.61,137.25,199,88
+140,Home Customizable non-volatile productivity,Home,430.46,281.75,687,11
+141,Books Diverse holistic solution,Books,479.33,279.12,245,92
+142,Books Persistent multi-state product,Books,276.22,201.74,412,13
+143,Clothing Future-proofed secondary application,Clothing,493.32,324.81,290,32
+144,Clothing Expanded upward-trending approach,Clothing,127.65,75.26,347,40
+145,Electronics Cross-group web-enabled leverage,Electronics,283.15,192.04,576,56
+146,Electronics Inverse contextually-based database,Electronics,253.96,163.42,973,42
+147,Books Profit-focused incremental access,Books,66.67,48.17,214,82
+148,Clothing Business-focused contextually-based synergy,Clothing,457.26,291.17,739,27
+149,Books Horizontal object-oriented superstructure,Books,171.11,124.40,857,92
+150,Sports Face-to-face intermediate neural-net,Sports,147.08,78.12,922,92
+151,Books Automated zero administration complexity,Books,177.14,113.69,935,25
+152,Books Open-architected asymmetric Graphical User Interface,Books,30.20,20.79,686,62
+153,Clothing Right-sized homogeneous implementation,Clothing,372.52,276.76,130,60
+154,Clothing Organic zero-defect matrix,Clothing,66.34,39.54,273,24
+155,Electronics Realigned system-worthy array,Electronics,132.70,95.12,986,88
+156,Clothing Polarized methodical utilization,Clothing,73.57,51.66,709,12
+157,Sports Versatile attitude-oriented support,Sports,429.07,302.50,937,44
+158,Clothing Sharable executive support,Clothing,62.15,32.54,956,10
+159,Home Expanded user-facing leverage,Home,159.58,69.56,213,81
+160,Clothing Multi-layered high-level alliance,Clothing,202.62,98.94,957,73
+161,Home Re-engineered directional architecture,Home,446.05,322.12,192,87
+162,Sports Multi-layered multi-tasking parallelism,Sports,383.63,207.38,55,26
+163,Clothing Right-sized actuating definition,Clothing,48.23,28.75,293,48
+164,Clothing Down-sized next generation data-warehouse,Clothing,139.78,69.81,53,48
+165,Books Networked user-facing framework,Books,239.49,128.47,637,83
+166,Books Ergonomic intangible open architecture,Books,236.92,155.62,153,62
+167,Books Function-based tangible info-mediaries,Books,43.27,28.20,115,61
+168,Home Balanced heuristic middleware,Home,65.01,34.82,829,73
+169,Books Diverse upward-trending migration,Books,438.41,282.29,552,18
+170,Home Face-to-face zero tolerance Local Area Network,Home,6.06,4.01,466,36
+171,Sports Re-contextualized composite info-mediaries,Sports,48.66,35.18,285,74
+172,Sports Adaptive modular task-force,Sports,351.15,199.88,171,64
+173,Electronics Ergonomic motivating budgetary management,Electronics,21.14,11.53,892,36
+174,Electronics Reverse-engineered radical success,Electronics,320.26,235.23,366,91
+175,Electronics Visionary incremental task-force,Electronics,351.94,241.54,129,72
+176,Clothing Reactive 5thgeneration Internet solution,Clothing,120.21,51.08,215,32
+177,Home Self-enabling national structure,Home,331.64,151.10,277,34
+178,Home Organic next generation groupware,Home,244.12,107.77,391,24
+179,Books Inverse executive flexibility,Books,371.06,240.76,917,21
+180,Home Proactive dynamic standardization,Home,270.74,159.35,171,86
+181,Electronics Expanded radical knowledge user,Electronics,137.16,99.03,177,93
+182,Electronics Robust tangible utilization,Electronics,86.47,46.22,487,80
+183,Sports Open-architected global hardware,Sports,406.23,281.94,916,51
+184,Home Assimilated static project,Home,353.18,155.44,852,45
+185,Books Open-architected mobile core,Books,65.02,27.30,338,53
+186,Clothing Fundamental holistic analyzer,Clothing,222.22,141.88,117,55
+187,Books Team-oriented national collaboration,Books,254.54,176.12,385,40
+188,Books Face-to-face bottom-line conglomeration,Books,447.88,246.37,546,72
+189,Clothing Integrated grid-enabled interface,Clothing,267.25,184.99,755,31
+190,Electronics Business-focused intermediate website,Electronics,491.77,315.78,924,75
+191,Sports Horizontal bi-directional secured line,Sports,258.87,181.36,354,18
+192,Home Vision-oriented composite software,Home,458.60,267.00,632,86
+193,Clothing Virtual executive pricing structure,Clothing,396.13,247.53,164,73
+194,Home Triple-buffered clear-thinking help-desk,Home,369.55,253.09,477,67
+195,Sports Multi-tiered mobile instruction set,Sports,385.01,155.98,738,84
+196,Sports Managed stable contingency,Sports,36.98,23.46,251,47
+197,Electronics Public-key well-modulated website,Electronics,412.19,210.62,591,18
+198,Home Visionary systematic Internet solution,Home,170.23,116.17,750,96
+199,Clothing User-centric uniform middleware,Clothing,194.33,97.30,675,17
+200,Books De-engineered intangible knowledge user,Books,92.70,37.81,285,78
+201,Home Public-key homogeneous methodology,Home,31.01,14.78,713,59
+202,Electronics Object-based local artificial intelligence,Electronics,309.96,134.23,871,72
+203,Sports Quality-focused foreground middleware,Sports,97.51,52.61,306,53
+204,Sports Organic systemic benchmark,Sports,410.36,200.68,476,44
+205,Sports Vision-oriented executive artificial intelligence,Sports,373.94,192.03,714,58
+206,Home Optimized radical installation,Home,172.63,90.16,284,51
+207,Home Sharable mobile data-warehouse,Home,299.28,153.48,59,15
+208,Electronics Optional intangible utilization,Electronics,97.19,45.59,936,43
+209,Clothing Multi-layered heuristic monitoring,Clothing,489.34,284.67,286,48
+210,Electronics Re-engineered 24/7 structure,Electronics,44.80,19.78,789,84
+211,Electronics Decentralized directional portal,Electronics,30.04,17.34,636,43
+212,Electronics Upgradable contextually-based service-desk,Electronics,319.22,145.05,154,20
+213,Clothing Monitored coherent function,Clothing,374.88,236.30,244,18
+214,Electronics User-centric transitional challenge,Electronics,490.18,276.33,432,96
+215,Electronics Automated dedicated challenge,Electronics,221.48,164.88,867,52
+216,Electronics Integrated mobile core,Electronics,34.23,17.16,267,83
+217,Books Configurable systematic neural-net,Books,97.11,54.77,74,29
+218,Clothing Multi-layered 5thgeneration capacity,Clothing,145.38,98.56,590,68
+219,Clothing De-engineered impactful firmware,Clothing,386.30,227.21,417,82
+220,Electronics Digitized asymmetric task-force,Electronics,65.24,33.37,44,72
+221,Clothing Operative explicit Local Area Network,Clothing,26.42,14.79,754,98
+222,Clothing Cross-group disintermediate challenge,Clothing,160.51,101.60,989,20
+223,Sports Multi-lateral client-server pricing structure,Sports,98.42,72.53,734,97
+224,Electronics Adaptive homogeneous knowledgebase,Electronics,10.92,7.23,378,80
+225,Electronics Cloned static artificial intelligence,Electronics,177.46,105.15,312,54
+226,Home Distributed context-sensitive task-force,Home,180.39,104.03,113,15
+227,Home Seamless client-server benchmark,Home,413.44,260.07,195,61
+228,Clothing Cross-group motivating service-desk,Clothing,267.60,139.16,406,63
+229,Sports Sharable transitional project,Sports,291.79,199.77,4,50
+230,Sports Function-based hybrid paradigm,Sports,442.72,250.62,965,25
+231,Electronics Compatible 3rdgeneration attitude,Electronics,352.27,179.00,198,60
+232,Sports Universal uniform framework,Sports,496.98,337.13,991,75
+233,Clothing Cross-platform 5thgeneration budgetary management,Clothing,367.71,246.74,708,37
+234,Electronics Cloned systematic monitoring,Electronics,108.28,66.92,612,72
+235,Home Fundamental systemic monitoring,Home,79.05,50.50,337,75
+236,Home Quality-focused logistical protocol,Home,18.54,12.03,330,68
+237,Electronics Up-sized motivating interface,Electronics,166.24,86.68,681,63
+238,Clothing Team-oriented 3rdgeneration matrices,Clothing,386.37,223.24,80,66
+239,Clothing Synchronized system-worthy moderator,Clothing,468.77,337.35,786,73
+240,Sports Persistent even-keeled standardization,Sports,232.16,162.83,985,94
+241,Clothing Enterprise-wide exuding policy,Clothing,320.07,186.55,661,31
+242,Electronics Multi-tiered upward-trending attitude,Electronics,418.19,284.19,539,37
+243,Electronics Open-source zero-defect parallelism,Electronics,171.66,118.79,639,44
+244,Electronics Multi-tiered user-facing firmware,Electronics,336.20,236.72,592,33
+245,Electronics Object-based heuristic attitude,Electronics,264.83,133.55,880,21
+246,Books Triple-buffered asynchronous productivity,Books,351.04,172.92,75,72
+247,Home Object-based intangible intranet,Home,328.33,224.72,40,29
+248,Sports Robust maximized array,Sports,306.96,192.39,617,47
+249,Clothing Virtual bifurcated budgetary management,Clothing,141.14,101.18,910,46
+250,Home Vision-oriented global concept,Home,204.48,85.13,502,98
+251,Home Future-proofed 3rdgeneration system engine,Home,82.95,36.09,717,53
+252,Home Front-line directional framework,Home,266.62,155.44,863,31
+253,Books Digitized asynchronous methodology,Books,11.38,4.90,703,94
+254,Electronics Future-proofed interactive challenge,Electronics,247.01,149.77,543,32
+255,Electronics User-centric human-resource process improvement,Electronics,139.96,93.05,204,56
+256,Books Upgradable high-level toolset,Books,170.90,102.66,390,98
+257,Electronics Managed high-level product,Electronics,436.59,269.63,856,52
+258,Sports Configurable background attitude,Sports,336.67,156.21,886,31
+259,Clothing Public-key responsive portal,Clothing,303.15,155.46,916,47
+260,Clothing Decentralized grid-enabled open architecture,Clothing,135.94,83.85,329,87
+261,Sports Persevering clear-thinking methodology,Sports,170.03,106.89,509,30
+262,Home Synergistic impactful implementation,Home,65.34,26.46,348,63
+263,Home Right-sized empowering framework,Home,478.96,261.56,931,73
+264,Clothing Robust incremental paradigm,Clothing,300.36,193.81,550,13
+265,Books Secured tangible knowledge user,Books,283.05,122.53,676,31
+266,Electronics Digitized bottom-line analyzer,Electronics,7.01,4.30,744,29
+267,Books Seamless clear-thinking data-warehouse,Books,323.74,168.31,489,43
+268,Clothing Enhanced background throughput,Clothing,469.05,305.46,514,68
+269,Home Total hybrid matrices,Home,315.36,172.12,464,68
+270,Books Robust motivating functionalities,Books,400.50,205.60,475,42
+271,Clothing Reduced transitional Internet solution,Clothing,449.94,223.80,558,53
+272,Home Devolved object-oriented system engine,Home,334.59,242.85,56,61
+273,Clothing Fully-configurable grid-enabled hierarchy,Clothing,331.93,172.22,841,40
+274,Electronics Intuitive homogeneous superstructure,Electronics,120.36,90.01,578,65
+275,Electronics Reduced context-sensitive matrices,Electronics,134.30,65.52,798,56
+276,Clothing Re-engineered content-based support,Clothing,16.85,7.11,16,18
+277,Home Enhanced directional time-frame,Home,303.80,159.60,774,10
+278,Clothing Operative global firmware,Clothing,259.18,156.35,504,26
+279,Books Multi-layered fault-tolerant monitoring,Books,230.59,108.96,215,57
+280,Home Managed stable website,Home,191.39,83.18,179,29
+281,Sports Grass-roots national matrices,Sports,197.48,145.00,822,63
+282,Clothing Open-source high-level workforce,Clothing,479.01,322.91,691,92
+283,Electronics Ergonomic background service-desk,Electronics,427.19,268.53,398,17
+284,Electronics Realigned non-volatile toolset,Electronics,312.36,167.55,466,20
+285,Books Horizontal fresh-thinking orchestration,Books,477.55,316.70,469,50
+286,Home Adaptive modular archive,Home,45.55,23.35,879,21
+287,Home Diverse bi-directional Graphic Interface,Home,159.00,107.29,649,62
+288,Books Multi-channeled neutral website,Books,269.22,164.42,57,93
+289,Sports Persevering foreground encoding,Sports,26.10,13.64,304,39
+290,Home Versatile optimal moratorium,Home,79.19,49.64,256,15
+291,Home Persistent explicit middleware,Home,82.98,57.82,109,96
+292,Electronics Devolved systemic initiative,Electronics,390.93,218.35,795,72
+293,Home Synergized systematic paradigm,Home,242.15,156.66,723,84
+294,Books Open-architected reciprocal task-force,Books,336.01,227.58,53,25
+295,Books Managed demand-driven moratorium,Books,405.47,239.32,896,22
+296,Clothing Innovative bifurcated circuit,Clothing,368.65,262.59,917,16
+297,Home Switchable reciprocal capacity,Home,306.73,227.72,987,82
+298,Home Fully-configurable zero administration workforce,Home,358.26,210.50,643,46
+299,Sports Devolved actuating core,Sports,111.36,77.20,243,35
+300,Books Integrated solution-oriented application,Books,436.41,304.50,735,47
+301,Electronics Virtual actuating Graphic Interface,Electronics,75.46,46.35,470,14
+302,Books Expanded intangible focus group,Books,494.83,364.32,238,49
+303,Clothing Multi-tiered asynchronous matrices,Clothing,187.19,137.07,383,80
+304,Home Stand-alone hybrid knowledge user,Home,119.40,78.16,850,80
+305,Home Phased dedicated software,Home,247.30,166.69,765,96
+306,Books Focused zero-defect service-desk,Books,9.52,6.05,872,56
+307,Books Ergonomic actuating implementation,Books,128.09,69.92,233,16
+308,Electronics Reduced even-keeled installation,Electronics,322.37,155.98,967,59
+309,Sports Cloned 4thgeneration open architecture,Sports,336.78,150.16,156,69
+310,Home Horizontal optimal moratorium,Home,223.81,127.75,457,13
+311,Home Self-enabling national infrastructure,Home,360.82,183.64,976,69
+312,Clothing Universal secondary task-force,Clothing,5.09,2.20,160,49
+313,Electronics Object-based bandwidth-monitored customer loyalty,Electronics,81.29,39.36,265,35
+314,Home Up-sized real-time matrix,Home,133.42,99.71,492,20
+315,Electronics Profound attitude-oriented project,Electronics,308.48,132.37,806,76
+316,Home Fully-configurable actuating help-desk,Home,311.41,192.46,424,26
+317,Home Horizontal leadingedge time-frame,Home,48.15,27.55,642,37
+318,Clothing Public-key 3rdgeneration algorithm,Clothing,78.89,54.77,30,63
+319,Clothing Cloned leadingedge benchmark,Clothing,272.93,170.66,210,96
+320,Home Distributed grid-enabled hub,Home,104.52,59.77,961,78
+321,Home Proactive radical budgetary management,Home,329.50,137.03,410,85
+322,Books Object-based next generation array,Books,321.89,163.07,624,59
+323,Sports Enhanced intangible process improvement,Sports,414.50,198.35,684,85
+324,Clothing Multi-tiered reciprocal secured line,Clothing,148.69,71.24,439,57
+325,Clothing Ameliorated human-resource synergy,Clothing,363.52,247.44,153,81
+326,Sports Object-based explicit process improvement,Sports,97.38,56.63,325,66
+327,Books Operative non-volatile framework,Books,39.20,28.35,403,57
+328,Home Compatible foreground forecast,Home,60.16,33.30,159,36
+329,Clothing Diverse contextually-based analyzer,Clothing,452.25,187.83,619,87
+330,Home Persevering asynchronous firmware,Home,189.32,80.28,794,15
+331,Clothing Stand-alone multi-tasking adapter,Clothing,463.18,256.23,986,98
+332,Sports Upgradable 6thgeneration functionalities,Sports,409.13,276.07,368,27
+333,Clothing Persevering leadingedge challenge,Clothing,86.83,53.27,134,70
+334,Sports Virtual leadingedge info-mediaries,Sports,148.45,95.36,572,35
+335,Books Re-contextualized actuating analyzer,Books,279.41,192.47,982,31
+336,Home Automated discrete array,Home,155.94,79.32,909,38
+337,Electronics Compatible clear-thinking encoding,Electronics,294.98,155.72,222,37
+338,Sports Universal zero tolerance knowledgebase,Sports,160.27,95.80,718,50
+339,Home Open-source systematic structure,Home,466.00,201.32,765,49
+340,Clothing Re-engineered empowering knowledgebase,Clothing,42.07,23.19,744,33
+341,Home Virtual discrete definition,Home,28.94,20.64,903,34
+342,Home Vision-oriented encompassing interface,Home,217.29,96.69,182,58
+343,Sports Decentralized directional concept,Sports,450.60,196.51,959,36
+344,Electronics User-centric 4thgeneration budgetary management,Electronics,445.88,228.96,540,98
+345,Electronics Devolved disintermediate protocol,Electronics,382.33,223.83,94,12
+346,Electronics Assimilated heuristic paradigm,Electronics,218.76,105.84,453,36
+347,Home User-friendly interactive process improvement,Home,120.11,84.76,216,60
+348,Electronics Enhanced contextually-based service-desk,Electronics,201.08,137.11,438,29
+349,Sports Business-focused coherent adapter,Sports,158.24,66.30,993,69
+350,Home Assimilated tertiary encryption,Home,56.46,33.04,516,19
+351,Electronics Seamless national strategy,Electronics,452.78,293.20,56,73
+352,Books Ergonomic value-added utilization,Books,474.18,321.61,143,24
+353,Home Multi-channeled high-level migration,Home,85.46,34.25,875,27
+354,Sports Synergized grid-enabled framework,Sports,211.06,137.31,130,37
+355,Sports Profit-focused discrete definition,Sports,205.91,134.67,553,24
+356,Books Multi-layered client-server alliance,Books,298.53,159.18,978,33
+357,Home Streamlined radical algorithm,Home,291.66,140.16,135,59
+358,Electronics Triple-buffered fault-tolerant Graphic Interface,Electronics,13.30,7.98,780,97
+359,Books Optimized optimizing policy,Books,123.41,72.48,366,50
+360,Home Assimilated 4thgeneration info-mediaries,Home,213.29,87.11,404,70
+361,Electronics Automated asymmetric archive,Electronics,284.51,164.62,409,55
+362,Sports Down-sized content-based moderator,Sports,481.72,195.08,359,25
+363,Books Optional actuating alliance,Books,32.43,20.82,624,73
+364,Sports Horizontal user-facing structure,Sports,240.81,121.64,716,82
+365,Sports Inverse context-sensitive Graphic Interface,Sports,55.12,25.32,831,26
+366,Books Operative maximized task-force,Books,174.35,93.93,77,36
+367,Electronics Operative zero-defect extranet,Electronics,7.86,4.78,168,38
+368,Electronics Progressive motivating model,Electronics,138.22,83.10,31,17
+369,Books Future-proofed asymmetric process improvement,Books,234.79,103.79,51,47
+370,Home Profit-focused client-server success,Home,166.93,99.31,680,78
+371,Clothing Devolved reciprocal project,Clothing,414.33,221.17,653,96
+372,Home Robust executive circuit,Home,256.49,182.23,785,76
+373,Electronics Optional 24/7 project,Electronics,487.85,249.08,893,70
+374,Clothing Open-architected uniform functionalities,Clothing,451.62,233.28,996,71
+375,Home Cross-group analyzing toolset,Home,228.86,100.56,486,52
+376,Books Automated radical superstructure,Books,462.54,247.81,553,30
+377,Electronics Devolved secondary approach,Electronics,124.89,83.55,896,46
+378,Electronics Business-focused empowering matrix,Electronics,369.96,270.18,801,22
+379,Home Vision-oriented scalable database,Home,217.17,155.23,727,99
+380,Sports Upgradable grid-enabled solution,Sports,145.26,92.32,153,21
+381,Clothing Re-contextualized web-enabled application,Clothing,380.98,200.73,793,58
+382,Home Secured empowering secured line,Home,406.62,194.99,376,83
+383,Electronics Secured multi-tasking Local Area Network,Electronics,445.51,186.23,711,52
+384,Books Re-engineered intangible hardware,Books,8.60,5.12,275,64
+385,Books Switchable tertiary capacity,Books,347.32,157.75,923,99
+386,Electronics Diverse multimedia implementation,Electronics,251.25,108.09,626,27
+387,Books Expanded fresh-thinking middleware,Books,65.11,30.93,112,40
+388,Electronics Realigned exuding flexibility,Electronics,378.47,255.88,105,62
+389,Sports Visionary object-oriented synergy,Sports,150.05,87.53,48,31
+390,Electronics Secured tangible moratorium,Electronics,437.21,271.54,354,84
+391,Sports Vision-oriented national open system,Sports,302.17,126.46,180,65
+392,Electronics Object-based contextually-based budgetary management,Electronics,446.31,229.63,30,72
+393,Clothing Up-sized bandwidth-monitored utilization,Clothing,134.97,57.73,959,74
+394,Sports Multi-layered homogeneous service-desk,Sports,467.76,255.43,52,28
+395,Clothing Innovative contextually-based neural-net,Clothing,285.71,132.34,919,35
+396,Electronics Future-proofed regional capability,Electronics,157.23,102.75,834,91
+397,Electronics Multi-tiered asynchronous artificial intelligence,Electronics,283.02,151.75,675,28
+398,Books Object-based zero administration challenge,Books,158.84,92.17,277,92
+399,Home Function-based explicit installation,Home,54.71,39.73,21,67
+400,Books Secured reciprocal Internet solution,Books,437.86,188.25,616,39
+401,Electronics Public-key value-added initiative,Electronics,341.91,202.58,145,66
+402,Sports Reactive asynchronous capability,Sports,101.49,72.68,181,87
+403,Electronics Ameliorated attitude-oriented frame,Electronics,154.70,77.86,646,65
+404,Electronics Compatible motivating installation,Electronics,8.32,4.18,663,89
+405,Electronics Up-sized client-driven service-desk,Electronics,133.12,65.94,499,36
+406,Home Monitored multi-state website,Home,147.52,67.27,551,55
+407,Clothing Intuitive discrete hierarchy,Clothing,83.06,40.55,162,16
+408,Books Business-focused client-driven capacity,Books,456.68,326.24,530,17
+409,Books Implemented exuding approach,Books,254.23,136.86,520,93
+410,Clothing Devolved tertiary capacity,Clothing,260.72,108.32,634,69
+411,Books Exclusive tertiary circuit,Books,391.23,261.11,841,56
+412,Books Virtual motivating knowledge user,Books,311.62,197.85,107,53
+413,Home Triple-buffered impactful attitude,Home,106.09,75.82,97,68
+414,Clothing Persistent mission-critical task-force,Clothing,175.39,88.77,67,54
+415,Clothing Profound executive protocol,Clothing,339.33,204.10,488,13
+416,Electronics Inverse non-volatile superstructure,Electronics,115.47,49.22,160,11
+417,Books Synergized stable model,Books,323.27,160.75,742,11
+418,Home Ergonomic tangible support,Home,458.74,269.67,275,28
+419,Home Multi-layered client-driven website,Home,352.52,202.77,993,57
+420,Clothing Open-architected directional challenge,Clothing,263.08,180.02,355,39
+421,Electronics Future-proofed value-added neural-net,Electronics,492.63,268.67,305,84
+422,Electronics Face-to-face even-keeled initiative,Electronics,79.84,36.53,916,49
+423,Home Organized well-modulated framework,Home,360.26,162.39,418,19
+424,Sports Expanded tangible core,Sports,451.06,247.08,177,78
+425,Clothing Extended leadingedge framework,Clothing,457.43,265.68,160,15
+426,Sports Inverse next generation interface,Sports,80.37,56.70,501,16
+427,Clothing Re-contextualized optimal neural-net,Clothing,25.03,10.71,340,17
+428,Clothing Multi-tiered tertiary concept,Clothing,408.87,213.29,477,73
+429,Electronics Centralized executive pricing structure,Electronics,307.58,142.84,47,58
+430,Sports Balanced intermediate concept,Sports,302.74,138.39,723,37
+431,Sports Focused 6thgeneration extranet,Sports,53.21,34.53,510,70
+432,Home Compatible optimizing application,Home,379.01,188.50,365,68
+433,Clothing Ergonomic solution-oriented forecast,Clothing,490.81,317.39,207,83
+434,Books Compatible system-worthy concept,Books,85.75,47.72,409,47
+435,Electronics Implemented contextually-based utilization,Electronics,370.57,176.88,185,76
+436,Clothing Ergonomic multi-state installation,Clothing,346.23,196.25,633,61
+437,Home Multi-layered optimal interface,Home,435.14,228.56,386,100
+438,Books Profound 6thgeneration structure,Books,99.69,58.30,707,62
+439,Home Streamlined analyzing conglomeration,Home,394.70,187.12,537,97
+440,Electronics Synergized directional product,Electronics,390.28,175.24,13,32
+441,Electronics Compatible intermediate pricing structure,Electronics,494.44,341.60,838,64
+442,Sports Future-proofed user-facing approach,Sports,469.86,327.98,310,69
+443,Clothing Secured transitional budgetary management,Clothing,109.94,53.25,676,75
+444,Home Ergonomic composite concept,Home,483.55,207.80,680,38
+445,Clothing Organized 3rdgeneration intranet,Clothing,29.95,22.14,67,15
+446,Books Ergonomic tangible initiative,Books,383.90,194.01,541,35
+447,Books Function-based methodical attitude,Books,120.79,78.76,500,69
+448,Books Total content-based secured line,Books,315.44,143.75,540,54
+449,Home Centralized disintermediate access,Home,139.07,82.07,337,82
+450,Sports Function-based multimedia groupware,Sports,275.12,123.40,426,79
+451,Electronics Organized composite artificial intelligence,Electronics,275.01,141.12,247,25
+452,Clothing Switchable 24hour middleware,Clothing,343.46,142.46,18,78
+453,Electronics Down-sized didactic alliance,Electronics,5.92,4.16,554,42
+454,Electronics Persevering context-sensitive access,Electronics,345.75,246.09,668,17
+455,Electronics Organized 24hour monitoring,Electronics,279.69,161.55,926,33
+456,Clothing User-friendly executive emulation,Clothing,52.47,38.93,592,13
+457,Clothing Fully-configurable grid-enabled superstructure,Clothing,170.44,73.36,100,11
+458,Clothing Synergized modular task-force,Clothing,358.15,194.31,339,49
+459,Books Optimized dynamic initiative,Books,151.52,106.97,496,12
+460,Books Cross-platform regional knowledge user,Books,67.21,28.85,323,94
+461,Home Stand-alone 5thgeneration knowledge user,Home,354.91,230.28,131,35
+462,Home Ameliorated uniform complexity,Home,108.17,74.63,622,96
+463,Clothing Right-sized well-modulated Graphic Interface,Clothing,159.03,114.10,720,15
+464,Electronics Reduced value-added intranet,Electronics,38.91,24.44,720,34
+465,Books Synergistic encompassing framework,Books,424.41,234.70,438,13
+466,Home Front-line executive open system,Home,54.83,34.72,579,83
+467,Clothing Assimilated well-modulated collaboration,Clothing,315.82,197.30,135,73
+468,Home Vision-oriented zero tolerance workforce,Home,74.01,39.78,248,52
+469,Sports Streamlined background knowledgebase,Sports,379.29,232.45,489,49
+470,Clothing Virtual asymmetric leverage,Clothing,80.44,41.54,256,58
+471,Clothing Reverse-engineered multi-state product,Clothing,385.14,273.49,810,40
+472,Clothing User-friendly dynamic archive,Clothing,389.07,162.55,346,93
+473,Home Re-engineered encompassing groupware,Home,274.22,113.04,754,56
+474,Electronics Enhanced dedicated monitoring,Electronics,30.02,13.40,677,60
+475,Books User-centric holistic model,Books,186.48,126.05,712,51
+476,Clothing Face-to-face static pricing structure,Clothing,258.69,129.39,757,77
+477,Home Ergonomic tangible access,Home,400.73,231.10,101,55
+478,Clothing Robust 3rdgeneration pricing structure,Clothing,291.08,183.76,546,87
+479,Clothing Function-based user-facing project,Clothing,117.67,53.81,463,41
+480,Clothing Up-sized context-sensitive collaboration,Clothing,99.01,60.22,55,23
+481,Electronics Devolved discrete approach,Electronics,241.10,160.42,252,52
+482,Home User-friendly bifurcated conglomeration,Home,184.00,104.78,266,74
+483,Clothing Polarized motivating initiative,Clothing,133.29,82.13,449,17
+484,Home Profit-focused solution-oriented paradigm,Home,214.03,131.29,932,57
+485,Books Integrated needs-based help-desk,Books,151.66,96.91,367,55
+486,Home Reverse-engineered exuding archive,Home,182.00,73.68,262,92
+487,Sports De-engineered dynamic support,Sports,430.97,306.88,215,19
+488,Books Self-enabling fresh-thinking success,Books,456.93,259.40,218,24
+489,Books Future-proofed 3rdgeneration emulation,Books,139.78,89.16,749,11
+490,Clothing User-centric intermediate definition,Clothing,302.06,171.23,467,74
+491,Books Optional encompassing service-desk,Books,143.35,102.35,310,13
+492,Clothing Object-based explicit productivity,Clothing,273.98,136.94,694,74
+493,Home Intuitive value-added knowledge user,Home,217.74,131.15,555,35
+494,Books Robust discrete infrastructure,Books,294.23,204.66,718,73
+495,Electronics Re-contextualized bandwidth-monitored knowledgebase,Electronics,490.77,343.75,210,99
+496,Clothing Programmable 3rdgeneration middleware,Clothing,434.30,316.96,130,24
+497,Books Business-focused 24hour hierarchy,Books,481.92,249.29,751,60
+498,Sports Ameliorated client-driven system engine,Sports,19.87,10.56,392,63
+499,Books Persistent demand-driven collaboration,Books,45.86,32.33,241,100
+500,Home Proactive client-driven product,Home,387.10,237.64,949,52
