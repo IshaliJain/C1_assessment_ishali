@@ -1,0 +1,5 @@
+{
+  "name": "Databricks Medallion Pipeline",
+  "install": "./scripts/cloud-agent-install.sh",
+  "terminals": []
+}

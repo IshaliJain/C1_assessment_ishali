@@ -1,0 +1,5 @@
+# Local development and Cloud Agent environment dependencies
+# PySpark requires Java (OpenJDK) — provided by the default Cloud Agent image
+pandas==2.2.3
+pyspark==3.5.3
+pytest==8.3.4
